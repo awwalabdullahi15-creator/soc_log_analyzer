@@ -1,0 +1,6 @@
+SOC ALERT REPORT
+==================================================
+[MEDIUM] Brute-force suspicion: 192.168.1.10 had 4 failed login attempts within 5 minutes.
+[HIGH] Brute-force suspicion: 198.51.100.25 had 5 failed login attempts within 5 minutes.
+[HIGH] Privileged account targeting: 203.0.113.50 made 2 failed login attempts against admin/root-level accounts within 5 minutes.
+[MEDIUM] Possible scanning activity: 198.51.100.25 generated 6 events within 1 minute.
